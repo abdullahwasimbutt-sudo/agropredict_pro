@@ -89,3 +89,9 @@ data/     the dataset and its source
 **Deploying on Streamlit Community Cloud:** set the main file to `app/streamlit_app.py`. It reads `app/requirements.txt`, which asks for the small CPU build of PyTorch. The `.streamlit` folder must be in the repository, or the app loses its fonts and colours.
 
 Fonts: Bricolage Grotesque and Atkinson Hyperlegible Next, both under the SIL Open Font License.
+
+## Additional Documentation
+
+- [Windows Setup Guide](docs/Windows_setup.md) - Step-by-step instructions for installing and running AgroPredict Pro on Windows.
+- [Frequently Asked Questions](docs/faq.md) - Answers to common questions about inputs, predictions, missing readings, and project limitations.
+
